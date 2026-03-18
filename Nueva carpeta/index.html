@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Clima</title>
+    <!-- Vincula con el archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Dashboard de Clima</h1>
+            <p>Consulta el clima actual de cualquier ciudad al instante.</p>
+        </header>
+
+        <main>
+            <!-- Sección para el formulario de búsqueda -->
+            <section class="search-section card">
+                <form id="weather-form">
+                    <label for="city-input">Buscar Ciudad:</label>
+                    <div class="input-group">
+                        <input type="text" id="city-input" placeholder="Ej. Madrid, Santiago, México..." required
+                            autocomplete="off">
+                        <!-- El botón para enviar el formulario desencadena el submit -->
+                        <button type="submit" id="search-btn">Buscar</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="result-section" id="result-container">
+            </section>
+        </main>
+    </div>
+
+    <script src="persistence.js"></script>
+    <script src="state.js"></script>
+    <script src="service.js"></script>
+    <script src="ui.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
